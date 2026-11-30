@@ -1,0 +1,295 @@
+Android Application Development – 
+Practical Viva Questions with Answers
+Practical 1: Install Android Studio and Create a Simple 
+Android Application
+1. What is Android Studio? Android Studio is the official IDE used to develop Android 
+applications.
+2. What is Android? Android is an open-source operating system mainly used in 
+smartphones and tablets.
+3. Which programming languages are used for Android development? Java and Kotlin
+.
+4. What is anIDE? IDE stands for Integrated Development Environment.
+5. What is an Emulator? An emulator is a virtual Android device used to run and test 
+applications ona computer.
+6. What is an APK? APK stands for Android Package Kit. It is an installable file of an 
+Android application.
+7. What is SDK? SDK stands for Software Development Kit. It provides tools and 
+libraries forAndroid development.
+8. What is the use of AndroidManifest.xml? It contains important information about 
+the application, suchas activities and permissions.
+9. What is Gradle? Gradle is a build automation tool used to build Android 
+applications.
+10. What is an Activity? An Activity represents a single screen of an Android 
+application.
+Practical 2: Design UI Using TextView and LinearLayout
+code.tutsplus.com
+1. What is TextView? TextViewis a UI component used to display text onthe screen.
+2. What is LinearLayout? LinearLayout is a layout that arranges UI components in a 
+single direction.
+3. What are the types of LinearLayout? Vertical and Horizontal.
+4. What is the difference between Vertical and Horizontal LinearLayout? Vertical 
+arranges components from top to bottom, while Horizontal arranges them from left 
+to right.
+5. What is XML in Android? XML stands for Extensible Markup Language. It is used to 
+design Android user interfaces. 6. What is android:layout_width? It defines the widthof a view.
+7. What is android:layout_height? It defines the height of a view.
+8. What is wrap_content? It makes the viewas large as required by its content.
+9. What is match_parent? It makes the viewoccupy the available size of its parent.
+10. What is gravity? Gravity controls the alignment of content inside a viewor layout.
+Practical 3: Create Registration Form Using EditText and 
+Button
+firebase.google.com
+1. What is EditText? EditTextis a UI component used to accept input fromthe user.
+2. What is Button? Buttonis a UI component used to performanaction whenclicked.
+3. How do you get text from EditText? By using getText().toString ().
+4. How do you display a message in Android? By using Toast or TextView.
+5. What is Toast? Toast is a small popup message displayed fora short time.
+6. What is setOnClickListener()? It is used to handle click events ona view.
+7. What is inputType? It specifies the type of input accepted in EditText, such as text, 
+numberorpassword.
+8. How do you make a password field? By setting the input type to textPassword.
+9. What is a click event? An event that occurs when a user clicks on a button or 
+another clickable view.
+10. What is validation? Validation means checking whether the entered information 
+is correct ornot.
+Practical 4: Design UI Using RelativeLayout or 
+ConstraintLayout
+1. What is RelativeLayout? RelativeLayout arranges views relative to other views or 
+the parent layout.
+2. What is ConstraintLayout? ConstraintLayout is a layout that positions views using 
+constraints.
+3. What is the difference between LinearLayout and RelativeLayout? LinearLayout
+arranges views in one direction, whereas RelativeLayout positions views relative to 
+otherviews or the parent.
+4. What is the advantage of ConstraintLayout? It helps create flexible and complex 
+user interfaces witha flatterviewhierarchy.
+5. What is a parent layout? It is the mainlayout that contains otherUI components.
+6. What is a child view? A viewplaced inside another layout is called a child view. 7. What is padding? Padding is the space between the content and the boundary of a 
+view.
+8. What is margin? Marginis the space outside the boundary of a view.
+9. What is a constraint? A constraint defines the position of a view relative to 
+anotherviewor its parent.
+10. Which layout is better for complex UI design? ConstraintLayout is generally 
+preferred.
+Practical 5: Create Two Activities and Pass Data Using 
+Intent
+linkedin.com
+1. What is Intent? Intent is a messaging object used to communicate between 
+Android components.
+2. What are the types of Intent? Explicit Intent and Implicit Intent.
+3. What is Explicit Intent? It specifies the exact component oractivity to open.
+4. What is Implicit Intent? It specifies an action to perform without directly naming 
+the target component.
+5. How do you start another Activity? By using startActivity (intent) .
+6. How do you pass data using Intent? By using putExtra().
+7. How do you receive data from Intent? By using getIntent () and retrieving the extra 
+value.
+8. What is Bundle? Bundle is used to store and transferdata inkey-value pairs.
+9. What is an Activity lifecycle? It is the series of states an Activity goes through 
+during its lifetime.
+10. What is finish()? It closes the current Activity.
+Practical 6: Implement Menu Options in Android 
+Application
+favpng.com
+1. What is a menuin Android? A menudisplays a list of options oractions to the user.
+2. What are the types of menus in Android? Options Menu, Context Menu and Popup 
+Menu.
+3. What is Options Menu? It displays the main actions of an Activity, usually in the 
+app bar.
+4. What is Context Menu? It displays options related to a particular view, usually 
+aftera long press.
+5. What is Popup Menu? It displays a small menuattached to a particularview.
+6. Whichfile is used to create a menu? AnXMLmenuresource file. 7. What is onCreateOptionsMenu()? It is a callback method used to create the 
+Options Menu.
+8. What is onOptionsItemSelected()? It handles the selectionof menuitems.
+9. What is MenuInflater? It converts anXMLmenuresource into Menuobjects.
+10. What is the use of menu items? Menu items provide actions such as Settings, 
+About and Exit.
+Practical 7: Store and Retrieve Data Using 
+SharedPreferences
+topcoder.com
+1. What is SharedPreferences? SharedPreferences is a storage mechanism used to 
+store small amounts of data inkey-value pairs.
+2. What type of data can be stored in SharedPreferences? String, Integer, Boolean, 
+Float and Long values.
+3. How do you store data in SharedPreferences? By using an Editor and putString(), 
+putInt () orotherput methods.
+4. How do you retrieve data? By using methods such as getString() and getInt ().
+5. What is Editor? Editor is used to modify SharedPreferencesdata.
+6. What is apply()? It saves changes asynchronously.
+7. What is commit()? It saves changes synchronously and returns a Booleanresult.
+8. What is the difference between apply() and commit()? apply() works 
+asynchronously, whereas commit() works synchronously.
+9. How do you delete a stored value? By using remove().
+10. How do you clear all SharedPreferences data? By using clear().
+Practical 8: Create SQLite Database and Insert Data
+stackoverflow.com
+1. What is SQLite? SQLite is a lightweight relational database used to store data 
+locally.
+2. Is SQLite anonline database? No, SQLite is anembedded local database.
+3. What is a database? A database is anorganized collectionof data.
+4. What is a table? A table stores data inrows and columns.
+5. What is a primary key? A primary key uniquely identifies eachrecord ina table.
+6. What is SQLiteOpenHelper? It is a helper class used to create and manage an 
+SQLite database.
+7. What is onCreate() in SQLiteOpenHelper? It is called when the database is created 
+for the first time.
+8. What is onUpgrade()? It is used to update the database structure when the 
+database versionchanges. 9. What is ContentValues? It is used to store column-value pairs before inserting or 
+updating database records.
+10. Which method is used to insert data? The insert() method of SQLiteDatabase.
+Practical 9: Retrieve and Display Data from SQLite 
+Database
+1. How do you retrieve data from SQLite? By using the query() or rawQuery() method.
+2. What is Cursor? Cursor is an interface used to access the results returned by a 
+database query.
+3. What is moveToFirst()? It moves the cursor to the first record.
+4. What is moveToNext()? It moves the cursor to the next record.
+5. How do you get a String value from Cursor? By using getString().
+6. What is SELECT query? SELECT is an SQL command used to retrieve data from a 
+table.
+7. What is WHERE clause? WHERE is used to retrieve records that satisfy a particular 
+condition.
+8. What is DELETE query? DELETE is used to remove records froma database table.
+9. What is UPDATE query? UPDATE is used to modify existing records.
+10. Why should we close Cursor? To release database-related resources.
+Practical 10: Develop a Simple Calculator Mobile 
+Application
+medium.com
+1. What is a calculator application? It is an application used to perform mathematical 
+operations.
+2. Which UI components are used in a calculator? TextView, Button and sometimes 
+EditText.
+3. What are the basic arithmetic operations? Addition, subtraction, multiplication 
+and division.
+4. Which symbol is used for addition? +
+5. Which symbol is used for subtraction? -
+6. Which symbol is used for multiplication? *
+7. Which symbol is used for division? /
+8. What is anevent listener? It listens foruseractions suchas buttonclicks.
+9. What is the use of switch statement? It is used to execute different operations 
+based ona selected case.
+10. How do you handle division by zero? By checking whether the divisor is zero 
+before performing division.
+Practical 11: Mini Project – To-Do List / Student Information App
+1. What is a mini project? A mini project is a small application developed to 
+demonstrate programming concepts.
+2. What is a To-Do List application? It is an application used to create, manage and 
+track daily tasks.
+3. What is a Student Information App? It is an application used to store and manage 
+student details.
+4. Whichdatabase canbe used ina mini project? SQLite.
+5. Which components are used in a To-Do List app? EditText, Button, TextView and 
+ListView or RecyclerView.
+6. What is ListView? ListViewdisplays a list of items ina vertically scrollable list.
+7. What is RecyclerView? RecyclerView efficiently displays large or changing lists of 
+data.
+8. What is CRUD? CRUD stands forCreate, Read, Update and Delete.
+9. How can you delete a task? By using a delete button and removing the selected 
+task fromthe data source.
+10. How can you store student information permanently? By using SQLite database 
+oranotherpersistent storage solution.
+Most Important CommonViva Questions
+These questions are frequently useful across multiple Android practicals.
+N
+o.
+Question Short answer
+1
+Full form of 
+XML?
+Extensible MarkupLanguage
+2
+Full form of 
+APK?
+Android Package Kit
+3
+Full form of 
+SDK?
+Software Development Kit
+4 Full formof IDE? Integrated Development Environment
+5 What is Java? Anobject-oriented programming language
+6 What is Kotlin? A programming language forAndroid development 7 What is API? ApplicationProgramming Interface
+1
+0
+What is 
+debugging?
+Finding and fixing errors ina program
+1
+1 What is Toast? A short popup message
+1
+2 What is Logcat? A tool used to viewapplicationlogs
+1
+3 What is R.java?
+A generated resource reference class in traditional 
+Android builds
+1
+4 What is dp? Density-independent pixel
+1
+5 What is sp? Scale-independent pixel
+Important Practical Coding Questions
+Examiners may also ask youto explainthese commonly used Android methods.
+Method Purpose
+setContentView() Sets the Activity's layout
+findViewById() Finds a viewusing its ID
+setText() Sets text ina view
+getText() Gets text froma view
+setOnClickListener() Handles buttonclicks
+startActivity () Opens anotherActivity
+putExtra() Passes data using Intent
+getIntent ()
+Gets the Intent received by an 
+Activity
+makeText() Creates a Toast message
+show() Displays a Toast message insert()
+Inserts data into SQLite
+getSharedPreferences() Accesses SharedPreferences
+Top 15 Questions You Must Prepare 
+Before YourViva
+High-priority revision
+1.	 What is Android Studio?
+2.	 What is an Activity?
+3.	 What is the difference between TextView and EditText?
+4.	 What is LinearLayout?
+5.	 What is the difference between match_parent and wrap_content?
+6.	 What is Toast?
+7.	 What is Intent?
+8.	 What is the difference betweenExplicit and Implicit Intent?
+9.	 What is SharedPreferences?
+10.	 What is SQLite?
+11.	 What is Cursor?
+12.	 What is the difference between RelativeLayout and ConstraintLayout?
+13.	 What is onClickListener?
+14.	 What is CRUD?
+15.	 What is the Activity lifecycle?
+Practice YourAndroid Viva
+Try answering these questions yourself to check yourpreparation.
+Android Viva Mini Test
+0/ 5 answered
+Q1. Whichcomponent is used to accept user input in Android?
+TextView
+EditText
+ImageView
+LinearLayout
+Q2. Whichmethod is used to openanotherActivity?
+setText()
+insert()
+startActivity()
+getString()
+Q3. Whichstorage uses key-value pairs? SQLite
+SharedPreferences
+Cursor
+ListView
+Q4. Whichinterface is used to access SQLite query results?
+Intent
+Bundle
+Cursor
+Editor
+Q5. What does CRUD stand for?
+Create, Read, Update, Delete
+Copy, Run, Upload, Download
+Create, Remove, Use, Display
+Connect, Read, Update, Develop
+Submit Answers
+Exam tip: Learn the definition, purpose and one example of every component. Most 
+practical viva examiners ask what youused, why youused it and howit works.
+Good luck with your Android practical exam!
